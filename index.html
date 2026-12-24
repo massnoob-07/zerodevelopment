@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZeroDevelopment — Official ZET • Zero Bot &amp; Dashboard</title>
+  <meta name="description" content="ZeroDevelopment (zerodevelopment.com) — Official ZET • Zero Discord Bot &amp; Dashboard. Ultra-fast AutoMod (100+ native rules), instant Anti-Nuke #jail lockdown, 0.1s grabber scanner, 400% VC Audio Music, 15 Studio FX, Tickets, AI &amp; KeyAuth Per-Server Dashboard. Dev by Massnoob." />
+  <meta name="keywords" content="ZeroDevelopment, zerodevelopment.com, ZET Zero, Zero Discord bot, ZeroDevelopment dashboard, fastest Discord AutoMod bot, Anti-Nuke Discord bot, 400% VC Audio bot, KeyAuth Discord dashboard, Massnoob" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#00f0ff" />
+  <link rel="canonical" href="https://zerodevelopment.com/" />
+  <link id="site-favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23070b14'/%3E%3Cpolygon points='32,8 56,22 56,42 32,56 8,42 8,22' fill='none' stroke='%2300f0ff' stroke-width='4'/%3E%3Cpath d='M22 23h20L22 41h20' fill='none' stroke='%23ffffff' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ZeroDevelopment" />
+  <meta property="og:title" content="ZeroDevelopment — ZET • Zero | All-In-One Discord Core" />
+  <meta property="og:description" content="Official ZeroDevelopment portal &amp; dashboard: 100+ Native AutoMod • 0.1s Grabber Scanner • Instant Anti-Nuke #jail • 400% VC Audio • 15 Studio FX • KeyAuth Dashboard." />
+  <meta property="og:url" content="https://zerodevelopment.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ZeroDevelopment — Official ZET • Zero Bot &amp; Dashboard" />
+  <meta name="twitter:description" content="Official ZeroDevelopment portal &amp; KeyAuth dashboard by Massnoob." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "ZeroDevelopment",
+        "alternateName": ["ZET Zero", "ZeroDevelopment Bot", "ZeroDevelopment Dashboard"],
+        "url": "https://zerodevelopment.com/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "ZeroDevelopment — ZET • Zero",
+        "applicationCategory": "CommunicationApplication",
+        "operatingSystem": "Web, Discord",
+        "url": "https://zerodevelopment.com/",
+        "author": {
+          "@type": "Person",
+          "name": "Massnoob"
+        },
+        "description": "All-in-One Discord bot & KeyAuth per-server dashboard featuring 100+ Native AutoMod rules, instant Anti-Nuke #jail lockdown, 0.1s grabber scanner, 400% VC audio music, and 15 Studio FX."
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
+</head>
+<body>
+  <canvas id="void-canvas" aria-hidden="true"></canvas>
+  <div id="parallax-deck" class="parallax-deck" aria-hidden="true">
+    <span class="void-orb vo-1"></span>
+    <span class="void-orb vo-2"></span>
+    <span class="void-orb vo-3"></span>
+    <span class="void-shard vs-1"></span>
+    <span class="void-shard vs-2"></span>
+  </div>
+  <div id="cursor-aura" class="cursor-aura" aria-hidden="true"></div>
+  <div id="adaptive-cursor-ring" class="adaptive-cursor-ring" aria-hidden="true"></div>
+  <div id="adaptive-cursor-dot" class="adaptive-cursor-dot" aria-hidden="true"></div>
+
+  <!-- Unique Per-Page Transition FX Layer -->
+  <div id="page-fx-overlay" class="page-fx-overlay hidden" aria-hidden="true">
+    <div class="pfx-beam"></div>
+    <div class="pfx-ring"></div>
+    <div class="pfx-label-wrap">
+      <span id="pfx-num" class="pfx-num">01</span>
+      <span id="pfx-title" class="pfx-title">HOME</span>
+    </div>
+  </div>
+
+  <!-- 10-Second Zero-Gravity Intro (NO PASSWORD!) -->
+  <div id="zero-intro" class="zero-intro" role="dialog" aria-label="ZeroDevelopment Intro">
+    <div class="intro-rings" aria-hidden="true">
+      <span class="ir r1"></span>
+      <span class="ir r2"></span>
+      <span class="ir r3"></span>
+      <span class="ir r4"></span>
+    </div>
+    <div class="intro-core">
+      <div class="intro-top">
+        <span class="intro-pill"><span class="live-dot"></span> ZERODEVELOPMENT • 10-PAGE PORTAL</span>
+        <span id="intro-countdown" class="intro-timer">10s</span>
+      </div>
+      <div class="intro-emblem-stage">
+        <div class="emblem-halo"></div>
+        <div id="intro-icon-slot" class="intro-icon-slot"></div>
+      </div>
+      <h1 class="intro-wordmark">ZERO<span>DEV</span></h1>
+      <p id="intro-phase" class="intro-phase">IGNITING ORBITAL CORE</p>
+      <p id="intro-sub" class="intro-sub">Booting 10 animated pages &amp; custom emojis...</p>
+      <div class="intro-steps" aria-hidden="true">
+        <span data-step="0" class="active">Core</span>
+        <span data-step="1">Shield</span>
+        <span data-step="2">Audio</span>
+        <span data-step="3">Launch</span>
+      </div>
+      <div class="intro-bar-track">
+        <div id="intro-bar-fill" class="intro-bar-fill"></div>
+      </div>
+      <div class="intro-bottom">
+        <span class="intro-nopass">OPEN ACCESS • NO PASSWORD</span>
+        <button type="button" class="skip-btn" onclick="skipZeroIntro()">Enter Now →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Command HUD Navbar -->
+  <header class="hud-nav-wrap">
+    <div class="hud-nav">
+      <button type="button" class="brand brand-btn" onclick="goToPage(0)">
+        <span id="brand-icon-slot" class="brand-icon-slot"></span>
+        <span class="brand-name">ZERO<strong>DEV</strong></span>
+      </button>
+      <nav class="hud-links" id="hud-page-links" aria-label="Pages"></nav>
+      <div class="hud-actions">
+        <button type="button" class="hud-tool-btn" onclick="toggleStudio()" title="Change Theme & Icon">
+          <span class="swatch-dot" id="nav-theme-dot"></span> Studio
+        </button>
+        <button type="button" class="hud-tool-btn" onclick="replayZeroIntro()" title="Replay 10s Intro">↻ 10s</button>
+        <a
+          href="https://discord.com/oauth2/authorize?client_id=1537003879806271578&permissions=8&scope=bot%20applications.commands"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="kodura-invite is-sm"
+        >
+          <span class="ki-glow" aria-hidden="true"></span>
+          <span class="ki-border" aria-hidden="true"></span>
+          <span class="ki-sheen" aria-hidden="true"></span>
+          <span class="ki-text">⚡ INVITE</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 10-PAGE INTERACTIVE STAGE -->
+  <main id="pages-stage" class="pages-stage container">
+
+    <!-- PAGE 01: HOME -->
+    <section class="zero-page active" data-page="0" data-slug="home" data-title="Home" data-fx="mode-portal">
+      <div class="hero">
+        <div class="hero-left">
+          <div class="signal-row">
+            <span class="sig-pill ok">{/} SUPPORTS COMMANDS</span>
+            <span class="sig-pill info">USES AUTOMOD BADGE</span>
+            <span class="sig-pill live"><span class="live-dot"></span> 31ms LIVE</span>
+          </div>
+          <h1 class="hero-title">GRAVITY-FREE<br /><span class="chrome-text">DISCORD POWER</span></h1>
+          <p class="hero-desc">
+            <strong>ZET • Zero</strong> (<code>✎ ﹗ ʐɛʀօ ༝#3773</code>) by <strong>ZeroDevelopment</strong> — explore all <strong>10 interactive pages</strong> covering
+            AutoMod, 0.1s Grabber Scan, 3× Anti-Nuke, 400% VC Audio, 15 Studio FX, Tickets, AI, Speed Benchmarks, Badges &amp; KeyAuth.
+          </p>
+          <div class="hero-cta">
+            <a href="https://discord.com/oauth2/authorize?client_id=1537003879806271578&permissions=8&scope=bot%20applications.commands" target="_blank" rel="noopener noreferrer" class="kodura-invite is-lg">
+              <span class="ki-glow" aria-hidden="true"></span>
+              <span class="ki-border" aria-hidden="true"></span>
+              <span class="ki-sheen" aria-hidden="true"></span>
+              <span class="ki-text">⚡ INVITE ZET • ZERO <span class="ki-arrow">→</span></span>
+            </a>
+            <button type="button" class="ghost-btn" onclick="goToPage(1)">Explore 10 Pages →</button>
+          </div>
+          <div class="hero-mini-stats">
+            <div><strong>12+</strong><span>Live Servers</span></div>
+            <div><strong>106+</strong><span>AutoMod Rules</span></div>
+            <div><strong>38+</strong><span>Commands</span></div>
+            <div><strong>70/70</strong><span>Tests Passed</span></div>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="orbital-stage">
+            <div class="orb-ring or-1"></div>
+            <div class="orb-ring or-2"></div>
+            <div class="orb-ring or-3"></div>
+            <div id="hero-icon-slot" class="orb-center-core"></div>
+            <div class="sat-chip sc-1 zg-float" style="--zgd:6.2s;--zgy:9px;--zgx:4px;--zgr:-2deg"><strong>106+</strong><span>AutoMod</span></div>
+            <div class="sat-chip sc-2 zg-float" style="--zgd:7.1s;--zgy:11px;--zgx:-5px;--zgr:2deg"><strong>0.1s</strong><span>Scanner</span></div>
+            <div class="sat-chip sc-3 zg-float" style="--zgd:6.6s;--zgy:8px;--zgx:5px;--zgr:1.5deg"><strong>400%</strong><span>VC Audio</span></div>
+            <div class="sat-chip sc-4 zg-float" style="--zgd:7.8s;--zgy:10px;--zgx:-4px;--zgr:-1.5deg"><strong>3×</strong><span>Nuke Lock</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 02: SECURITY -->
+    <section class="zero-page" data-page="1" data-slug="security" data-title="Security" data-fx="mode-iris">
+      <div class="sec-head">
+        <span class="eyebrow">PAGE 02 • SHIELD ENGINE</span>
+        <h2>Military-Grade Discord Security</h2>
+        <p>Four layered defense cores running concurrently with zero lag.</p>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card zg-card span-2" style="--zgd:7.2s;--zgy:7px;--zgx:3px;--zgr:0.5deg;--wd:5.8s;--wdelay:0s">
+          <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="card-tag">NATIVE AUTOMOD</span>
+          <h3>100+ Discord Native AutoMod Rules</h3>
+          <p>One-click batch deployment inside Discord’s official AutoMod engine with 300+ bad words, scam-link blocking, mention raid protection, profile shields, and automatic retry hardening.</p>
+          <div class="card-foot-bar"><span>Official Uses AutoMod Badge</span><span>106 ACTIVE</span></div>
+        </article>
+        <article class="bento-card zg-card" style="--zgd:6.5s;--zgy:9px;--zgx:-3px;--zgr:-0.7deg;--wd:6.4s;--wdelay:-1.2s">
+          <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="card-tag">MEDIA GUARD</span>
+          <h3>0.1s Grabber Scanner</h3>
+          <p>Detects hidden files, polyglot payloads &amp; token grabbers inside photos instantly — deletes threats and DMs exact details to the Bot Owner.</p>
+        </article>
+        <article class="bento-card zg-card" style="--zgd:7.7s;--zgy:8px;--zgx:4px;--zgr:0.6deg;--wd:6.1s;--wdelay:-2.1s">
+          <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="card-tag">ANTI-NUKE</span>
+          <h3>3× HeavyAlert Lock</h3>
+          <p>Blocks rogue bans, kicks, role edits, channel deletes &amp; unauthorized bot invites with one-tap ON/OFF dashboard buttons.</p>
+        </article>
+        <article class="bento-card zg-card span-2" style="--zgd:6.9s;--zgy:8px;--zgx:-3px;--zgr:-0.4deg;--wd:5.5s;--wdelay:-3s">
+          <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="card-tag">AUDIT GUARD</span>
+          <h3>Anti-Spam Critical Audit Log Filter</h3>
+          <p>Automatically detects noisy bot VC status spam, strips <code>SetVoiceChannelStatus</code> permissions, and keeps Kick, Ban, Delete &amp; Role Update audit logs crystal clear.</p>
+          <div class="card-foot-bar"><span>Zero Log Clutter</span><span>AUTO-STRIP ACTIVE</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PAGE 03: AUDIO LAB -->
+    <section class="zero-page" data-page="2" data-slug="audio" data-title="Audio Lab" data-fx="mode-wave">
+      <div class="sec-head">
+        <span class="eyebrow">PAGE 03 • CRYSTAL AUDIO ENGINE</span>
+        <h2>Anti-Stutter Music &amp; 400% VC Focus</h2>
+        <p>Live Lavalink frame-drop protection, zero VC leave/rejoin fallbacks, and 15 built-in DSP studio effects.</p>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card zg-card span-2" style="--zgd:6.8s;--zgy:8px;--zgx:3px;--zgr:0.4deg;--wd:5.6s;--wdelay:0s">
+          <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="card-tag">VC AUDIO FOCUS</span>
+          <h3>Real 400% Lavalink Auto-Boost</h3>
+          <p>Never server-mutes anyone. When rival bots or loud speakers enter the VC, our player automatically scales output up to real <strong>400%</strong> and smoothly returns to your manual 0–200% setting once quiet.</p>
+          <div class="card-foot-bar"><span>Zero Server Mute</span><span>SIGNAL-CUT PAUSE SFX</span></div>
+        </article>
+        <article class="bento-card zg-card" style="--zgd:7.4s;--zgy:9px;--zgx:-3px;--zgr:-0.5deg;--wd:6.1s;--wdelay:-1s">
+          <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="card-tag">SYNCED GRID</span>
+          <h3>24/7 VC &amp; .contro Sync</h3>
+          <p>Synchronized Ogg/Opus playback across Main + VC1–VC3 bots with persistent restart auto-rejoin configs.</p>
+        </article>
+      </div>
+      <div class="fx-marquee-wrap" style="margin-top:20px;">
+        <div class="fx-chips">
+          <span>Bassboost</span><span>Nightcore</span><span>8D Surround</span><span>Vaporwave</span><span>Karaoke</span>
+          <span>Tremolo</span><span>Vibrato</span><span>Rotation</span><span>Timescale</span><span>Low Pass</span>
+          <span>Soft EQ</span><span>Party Mode</span><span>Deep Bass</span><span>Crystal Voice</span><span>Clear Reset</span>
+        </div>
+      </div>
+      <div class="eq-visual-bar" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <!-- PAGE 04: COMMANDS -->
+    <section class="zero-page" data-page="3" data-slug="commands" data-title="Commands" data-fx="mode-shutter">
+      <div class="sec-head">
+        <span class="eyebrow">PAGE 04 • DUAL INPUT ENGINE</span>
+        <h2>Search All <span id="cmd-count-label">38</span> Commands</h2>
+        <p>Every command works seamlessly with both <code>/slash</code> and <code>.dot</code> prefixes.</p>
+      </div>
+      <div class="cmd-controls">
+        <input id="cmd-search" type="search" class="cmd-search" placeholder="Search command (automod, play, ticket, name, vcquiet)..." />
+        <div class="cmd-filter-bar" role="tablist">
+          <button type="button" class="cf-btn active" data-cat="all">All</button>
+          <button type="button" class="cf-btn" data-cat="security">Security</button>
+          <button type="button" class="cf-btn" data-cat="music">Music &amp; VC</button>
+          <button type="button" class="cf-btn" data-cat="setup">Setup</button>
+          <button type="button" class="cf-btn" data-cat="mod">Moderation</button>
+          <button type="button" class="cf-btn" data-cat="utility">AI &amp; Utility</button>
+        </div>
+      </div>
+      <div id="cmd-deck" class="cmd-deck"></div>
+    </section>
+
+    <!-- PAGE 05: KEYAUTH -->
+    <section class="zero-page" data-page="4" data-slug="keyauth" data-title="KeyAuth" data-fx="mode-prism">
+      <div class="sec-head">
+        <span class="eyebrow">PAGE 05 • ISOLATED PORTAL</span>
+        <h2>KeyAuth Per-Server Liquid Glass Dashboard</h2>
+        <p>One key = strictly one Discord server. Zero cross-server leaks, instant revocation, and live owner approval.</p>
+      </div>
+      <div class="portal-cta-card zg-float" style="--zgd:7.5s;--zgy:6px;--zgx:2px;--zgr:0.25deg">
+        <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="ka-feature-row">
+          <div><strong>SHA-256 Vault</strong><span>Raw keys shown once, never stored plaintext</span></div>
+          <div><strong>Owner-Only Gate</strong><span>Co-owners &amp; non-owners auto-kicked</span></div>
+          <div><strong>Basic → Full</strong><span>Music/Mute default, live Owner approval</span></div>
+          <div><strong>Login Log Channels</strong><span>Dedicated alert channel per server</span></div>
+        </div>
+        <div class="ka-flow-strip">
+          <span class="ka-step">1. Invite Bot</span>
+          <span class="ka-arrow">→</span>
+          <span class="ka-step">2. Join Zero Auth</span>
+          <span class="ka-arrow">→</span>
+          <span class="ka-step">3. Receive Key</span>
+          <span class="ka-arrow">→</span>
+          <span class="ka-step">4. Owner Approves Full</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 06: MODULES -->
+    <section class="zero-page" data-page="5" data-slug="modules" data-title="Modules" data-fx="mode-aurora">
+      <div class="sec-head">
+        <span class="eyebrow">PAGE 06 • COMMUNITY SUITE</span>
+        <h2>Tickets, Welcome, AI &amp; Branding</h2>
+        <p>Everything else a modern Discord server expects — packed cleanly into mobile-first Components V2.</p>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card zg-card" style="--zgd:6.7s;--zgy:8px;--zgx:-3px;--zgr:-0.6deg;--wd:5.9s;--wdelay:-1.7s">
+          <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="card-tag">TICKETS</span>
+          <h3>Support Ticket System</h3>
+          <p>9 built-in categories, private support channels, control embeds &amp; <code>/ticket removepanel</code> cleanup.</p>
+        </article>
+        <article class="bento-card zg-card" style="--zgd:7.4s;--zgy:9px;--zgx:3px;--zgr:0.5deg;--wd:6.2s;--wdelay:-2.6s">
+          <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="card-tag">ONBOARDING</span>
+          <h3>VIP Welcome &amp; 24/7 Rules</h3>
+          <p>Animated Crystal Welcome cards, auto-roles, interactive Wave button &amp; persistent 24/7 Rules keeper.</p>
+        </article>
+        <article class="bento-card zg-card" style="--zgd:7.1s;--zgy:8px;--zgx:-4px;--zgr:-0.5deg;--wd:6.0s;--wdelay:-1.4s">
+          <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="card-tag">VC TELEMETRY</span>
+          <h3>/vctime &amp; /vctop</h3>
+          <p>Channel-delete-safe voice timing with automatic backups, live session timers &amp; <code>/vcrestore</code>.</p>
+        </article>
+        <article class="bento-card zg-card" style="--zgd:6.8s;--zgy:9px;--zgx:4px;--zgr:0.65deg;--wd:6.5s;--wdelay:-2.3s">
+          <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="card-tag">BRANDING</span>
+          <h3>Per-Server Look</h3>
+          <p>Unique nickname (<code>.name</code>), avatar (<code>.avator</code>) &amp; banner (<code>.banar</code>) per server without overwriting others.</p>
+        </article>
+        <article class="bento-card zg-card span-2" style="--zgd:7.9s;--zgy:7px;--zgx:-3px;--zgr:-0.45deg;--wd:5.7s;--wdelay:-0.5s">
+          <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="card-tag">AI &amp; SUMMON</span>
+          <h3>Gemini AI + Crystal Priority Summon</h3>
+          <p>Instant AI chat via <code>@Bot</code> or <code>/ask</code> with smart chunk splitting, plus Crystal <code>/mention</code> summon with Stop, Ping +5 &amp; Clean Pings.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PAGE 07: SPEED -->
+    <section class="zero-page" data-page="6" data-slug="speed" data-title="Speed" data-fx="mode-glitch">
+      <div class="sec-head">
+        <span class="eyebrow">PAGE 07 • PERFORMANCE</span>
+        <h2>Benchmarks &amp; Zero-Lag Engine</h2>
+        <p>Engineered to feel instantaneous on every click, command, and audio stream.</p>
+      </div>
+      <div class="speed-grid">
+        <div class="speed-card zg-float" style="--zgd:6.8s;--zgy:6px;--zgx:2px;--zgr:0.3deg">
+          <div class="speed-num">~31<small>ms</small></div>
+          <h4>Warm REST Edge Ping</h4>
+          <p>Discards cold DNS/TLS spikes and reports true warm API RTT.</p>
+        </div>
+        <div class="speed-card zg-float" style="--zgd:7.4s;--zgy:8px;--zgx:-2px;--zgr:-0.3deg">
+          <div class="speed-num">0<small>ms</small></div>
+          <h4>Prewarmed Crystal RAM</h4>
+          <p>Themes &amp; GIF chrome strips pre-rendered at boot for instant replies.</p>
+        </div>
+        <div class="speed-card zg-float" style="--zgd:6.4s;--zgy:7px;--zgx:2px;--zgr:0.25deg">
+          <div class="speed-num">O(1)</div>
+          <h4>Prefix &amp; Button Routing</h4>
+          <p>Map-indexed dispatch &amp; concurrent acks eliminate 10062 errors.</p>
+        </div>
+        <div class="speed-card zg-float" style="--zgd:7.9s;--zgy:6px;--zgx:-2px;--zgr:-0.25deg">
+          <div class="speed-num">30<small>s</small></div>
+          <h4>Frame-Drop Node Guard</h4>
+          <p>Monitors Lavalink <code>/v4/stats</code> and demotes stuttering nodes live.</p>
+        </div>
+      </div>
+      <div class="bench-bars">
+        <div class="bb-row"><span>AutoMod Clean-Chat Skip</span><div class="bb-track"><div style="width:98%"></div></div><strong>0.1ms</strong></div>
+        <div class="bb-row"><span>Grabber Image Deep Scan</span><div class="bb-track"><div style="width:94%"></div></div><strong>~100ms</strong></div>
+        <div class="bb-row"><span>Music Button Reaction</span><div class="bb-track"><div style="width:96%"></div></div><strong>Instant</strong></div>
+        <div class="bb-row"><span>Crystal Theme Cache Hit</span><div class="bb-track"><div style="width:100%"></div></div><strong>RAM 100%</strong></div>
+      </div>
+    </section>
+
+    <!-- PAGE 08: BADGES & EMOJI PACK -->
+    <section class="zero-page" data-page="7" data-slug="badges" data-title="Badges" data-fx="mode-hex">
+      <div class="sec-head">
+        <span class="eyebrow">PAGE 08 • IDENTITY &amp; EMOJIS</span>
+        <h2>Official Badges &amp; Custom Emoji Pack</h2>
+        <p>Verified capabilities unlocked on Discord plus our own 12 theme-reactive animated vector emojis.</p>
+      </div>
+      <div class="badge-showcase-grid">
+        <div class="badge-box earned zg-float" style="--zgd:6.5s;--zgy:6px">
+          <span class="bb-icon">{/}</span>
+          <h4>Supports Commands</h4>
+          <p>Global slash commands registered &amp; live across all servers.</p>
+          <span class="sig-pill ok">UNLOCKED LIVE</span>
+        </div>
+        <div class="badge-box earned zg-float" style="--zgd:7.2s;--zgy:7px">
+          <span class="bb-icon">AM</span>
+          <h4>Uses AutoMod</h4>
+          <p>100+ active Discord Native AutoMod rules enforced.</p>
+          <span class="sig-pill ok">UNLOCKED LIVE</span>
+        </div>
+        <div class="badge-box zg-float" style="--zgd:7.6s;--zgy:6px">
+          <span class="bb-icon">✓</span>
+          <h4>Verified App</h4>
+          <p>Unlocks at 75–100+ servers after Discord App Verification.</p>
+          <span class="sig-pill info">ROADMAP</span>
+        </div>
+        <div class="badge-box zg-float" style="--zgd:6.9s;--zgy:7px">
+          <span class="bb-icon">★</span>
+          <h4>Premium App</h4>
+          <p>Available via Discord Monetization SKUs &amp; store review.</p>
+          <span class="sig-pill info">ROADMAP</span>
+        </div>
+      </div>
+      <div id="ze-pack-bar" class="ze-pack-bar" style="margin-top:26px;"></div>
+    </section>
+
+    <!-- PAGE 09: COMPARE -->
+    <section class="zero-page" data-page="8" data-slug="compare" data-title="Compare" data-fx="mode-depth">
+      <div class="sec-head">
+        <span class="eyebrow">PAGE 09 • WHY SWITCH</span>
+        <h2>ZET • Zero vs Standard Bots</h2>
+        <p>Replace 4–5 separate bots with one ultra-fast, self-healing orbital core.</p>
+      </div>
+      <div class="compare-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr><th>Feature</th><th class="col-zet">ZET • Zero</th><th>Typical Bots</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>100+ Native Discord AutoMod Sync</td><td class="yes">✓ Built-In</td><td class="no">✗ Manual / Paid</td></tr>
+            <tr><td>0.1s Deep Image Grabber Scanner</td><td class="yes">✓ Instant Delete + DM</td><td class="no">✗ Not Included</td></tr>
+            <tr><td>Anti-Nuke + 3× HeavyAlert Lock</td><td class="yes">✓ Auto-Restore</td><td class="mid">~ Basic Only</td></tr>
+            <tr><td>VC Audio Focus (Real 400% Boost)</td><td class="yes">✓ Zero Server Mute</td><td class="no">✗ 100% Cap</td></tr>
+            <tr><td>Anti-Stutter Frame-Drop Node Guard</td><td class="yes">✓ Live 30s Telemetry</td><td class="no">✗ Fixed Node</td></tr>
+            <tr><td>KeyAuth Per-Server Liquid Glass Dashboard</td><td class="yes">✓ SHA-256 Isolated</td><td class="no">✗ Shared / None</td></tr>
+            <tr><td>Per-Server Avatar, Banner &amp; Name</td><td class="yes">✓ Free</td><td class="no">✗ Premium Only</td></tr>
+            <tr><td>Dual <code>/slash</code> + <code>.dot</code> Prefix</td><td class="yes">✓ Both O(1)</td><td class="mid">~ Slash Only</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PAGE 10: DEPLOY & FAQ -->
+    <section class="zero-page" data-page="9" data-slug="deploy" data-title="Deploy" data-fx="mode-nebula">
+      <div class="sec-head">
+        <span class="eyebrow">PAGE 10 • LAUNCH NOW</span>
+        <h2>Deploy in 3 Steps &amp; FAQ</h2>
+        <p>Add ZET • Zero to your server in under 30 seconds.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Is ZET • Zero free to add to my Discord server?</summary>
+          <p>Yes! AutoMod, Anti-Nuke, 0.1s Grabber Guard, Music, 15 Studio FX, Tickets, Welcome, Moderation, VC Timing, and AI tools are free.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How does 400% VC Audio Focus work without muting friends?</summary>
+          <p>It never server-mutes anyone. When rival bots or loud speakers join, Lavalink boosts track output up to real 400%, then restores your manual volume automatically.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I get an individual Web Dashboard key?</summary>
+          <p>Invite ZET • Zero as the exact Discord Server Owner. Only the Bot Owner issues KeyAuth keys via <code>/key create</code> or the Owner Dashboard. New keys start in Basic mode until approved for Full Access.</p>
+        </details>
+      </div>
+      <div class="portal-cta-card zg-float" style="margin-top:28px;--zgd:7.5s;--zgy:6px;--zgx:2px;--zgr:0.25deg">
+        <div class="tri-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+        <h2>Ready to Go Gravity-Free?</h2>
+        <p>Click below to invite <strong>ZET • Zero</strong> and protect your community immediately.</p>
+        <div class="cta-center">
+          <a href="https://discord.com/oauth2/authorize?client_id=1537003879806271578&permissions=8&scope=bot%20applications.commands" target="_blank" rel="noopener noreferrer" class="kodura-invite is-xl">
+            <span class="ki-glow" aria-hidden="true"></span>
+            <span class="ki-border" aria-hidden="true"></span>
+            <span class="ki-sheen" aria-hidden="true"></span>
+            <span class="ki-text">⚡ INVITE ZET • ZERO NOW <span class="ki-arrow">→</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Bottom 10-Page Control Dock -->
+  <div class="page-dock-wrap" role="navigation" aria-label="Page Navigation Dock">
+    <div class="page-dock">
+      <button type="button" id="dock-prev" class="dock-arrow" onclick="stepPage(-1)" aria-label="Previous Page">←</button>
+      <div id="dock-dots" class="dock-dots"></div>
+      <span id="dock-counter" class="dock-counter">01 / 10</span>
+      <button type="button" id="dock-next" class="dock-arrow" onclick="stepPage(1)" aria-label="Next Page">→</button>
+    </div>
+  </div>
+
+  <!-- Live Theme & Icon Studio Drawer (12 Themes • 10 Icons • Motion Controls) -->
+  <div id="studio-backdrop" class="studio-backdrop hidden" onclick="toggleStudio(false)"></div>
+  <aside id="studio-drawer" class="studio-drawer hidden" aria-label="Theme and Icon Studio">
+    <div class="st-head">
+      <div>
+        <h3>Theme &amp; Icon Lab</h3>
+        <p>12 Themes • 10 Icons • Live Motion</p>
+      </div>
+      <button type="button" class="skip-btn" onclick="toggleStudio(false)">Done</button>
+    </div>
+    <div class="st-sec">
+      <span class="st-lbl">Color Theme (12)</span>
+      <div id="theme-grid" class="theme-grid"></div>
+    </div>
+    <div class="st-sec">
+      <span class="st-lbl">Brand &amp; Tab Icon (10)</span>
+      <div id="icon-grid" class="icon-grid"></div>
+    </div>
+    <div class="st-sec">
+      <span class="st-lbl">Zero-Gravity Speed <span id="zg-speed-val">1.0×</span></span>
+      <input id="zg-speed-slider" type="range" min="0.4" max="2.2" step="0.1" value="1" class="st-range" />
+    </div>
+    <div class="st-sec">
+      <label class="st-toggle-row">
+        <span>Starfield Particles</span>
+        <input id="star-toggle" type="checkbox" checked />
+      </label>
+    </div>
+    <button type="button" class="ghost-btn full" onclick="resetStudio()">Reset Default</button>
+  </aside>
+
+  <div class="zd-dev-float" aria-label="Developer Credit">
+    <span class="zd-dev-bolt">⚡</span>
+    <span class="zd-dev-lbl">DEV BY</span>
+    <span class="zd-dev-name" data-text="MASSNOOB">MASSNOOB</span>
+    <span class="zd-dev-spark">✦</span>
+  </div>
+
+  <script src="script.js?v=6"></script>
+</body>
+</html>
